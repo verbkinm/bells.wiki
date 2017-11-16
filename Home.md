@@ -6,12 +6,12 @@
 * Выбор дополнительных програм, запускаемых ОС до подачи звукового сигнала и после; 
 * Количество уроков 0 - 20, 2-е смены;
 
-**Зависимости:** _qt5-multimedia_
+**Зависимости:** qt5-multimedia
 
-**Дополнительные необходимые программы:** _Qt Assistant_
+**Дополнительные необходимые программы:** Qt Assistant
 
 Пути файлов
 
 **Windows:**
 
-***nix:** _~/.config/LYCEUM/Bells.conf; ~/.LYCEUM/Bells/bells.log_
+***nix:** ~/.config/LYCEUM/Bells.conf; ~/.LYCEUM/Bells/bells.log
